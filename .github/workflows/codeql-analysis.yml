@@ -17,4 +17,4 @@ jobs:
     name: CodeQL Analysis
     permissions:
       security-events: write
-    uses: fish-shop/workflows/.github/workflows/codeql-analysis.yml@ce1573bd5de139e2c1c29437c968cab461c96c90 # v1.14.36
+    uses: fish-shop/workflows/.github/workflows/codeql-analysis.yml@578f5de325f906431a073c93ce81160aef336557 # v1.14.37

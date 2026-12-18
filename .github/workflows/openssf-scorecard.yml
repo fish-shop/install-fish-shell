@@ -14,4 +14,4 @@ jobs:
     permissions:
       security-events: write # Needed to upload the results to code scanning dashboard
       id-token: write # Needed to publish results to OpenSSF API and get a badge
-    uses: fish-shop/workflows/.github/workflows/openssf-scorecard.yml@ce1573bd5de139e2c1c29437c968cab461c96c90 # v1.14.36
+    uses: fish-shop/workflows/.github/workflows/openssf-scorecard.yml@578f5de325f906431a073c93ce81160aef336557 # v1.14.37

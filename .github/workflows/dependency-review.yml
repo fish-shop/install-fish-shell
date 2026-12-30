@@ -11,4 +11,4 @@ jobs:
     name: Dependency Review
     permissions:
       pull-requests: write
-    uses: fish-shop/workflows/.github/workflows/dependency-review.yml@578f5de325f906431a073c93ce81160aef336557 # v1.14.37
+    uses: fish-shop/workflows/.github/workflows/dependency-review.yml@2d7ece2ec7c10c0f56b446b9b973ef4632b584cf # v1.14.38
